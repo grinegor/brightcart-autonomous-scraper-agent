@@ -4,6 +4,10 @@
 
 PASS
 
+## Public repository
+
+`https://github.com/grinegor/brightcart-autonomous-scraper-agent`
+
 ## Commands run
 
 ```bash

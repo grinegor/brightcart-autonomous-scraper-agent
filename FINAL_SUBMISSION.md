@@ -1,6 +1,6 @@
 # Final Submission
 
-Status: pending GitHub publication and TaskLearn evaluation.
+Status: ready for TaskLearn submission.
 
 TaskLearn requires:
 
@@ -8,7 +8,7 @@ TaskLearn requires:
 
 Public GitHub URL:
 
-- Pending.
+- https://github.com/grinegor/brightcart-autonomous-scraper-agent
 
 Validated locally:
 

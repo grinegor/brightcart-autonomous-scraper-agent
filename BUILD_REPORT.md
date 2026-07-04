@@ -8,6 +8,7 @@
 - API source: `TASKLEARN_SOURCE.json`
 - publish_required: true
 - submission_type: github_url
+- Public repository: `https://github.com/grinegor/brightcart-autonomous-scraper-agent`
 
 ## What was built
 
