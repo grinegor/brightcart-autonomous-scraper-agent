@@ -1,0 +1,56 @@
+{
+  "allowedDomains": [
+    "alpha-retail.example",
+    "beta-market.example"
+  ],
+  "seedUrls": [
+    "https://alpha-retail.example/category/widgets",
+    "https://beta-market.example/collections/smart-home"
+  ],
+  "fields": [
+    "title",
+    "price",
+    "availability",
+    "promoText",
+    "sourceUrl",
+    "pageType",
+    "crawlTimestamp",
+    "normalizationFlags"
+  ],
+  "crawlRules": {
+    "maxDepth": 2,
+    "retryAttempts": 2,
+    "timeoutSeconds": 8,
+    "excludePatterns": [
+      "/account/",
+      "/cart/",
+      "/checkout/",
+      "/login/",
+      "/admin/"
+    ],
+    "paginationParamNames": [
+      "page",
+      "p"
+    ]
+  },
+  "fixturePages": {
+    "https://alpha-retail.example/category/widgets": "fixtures/mock_site/alpha/widgets_page1.html",
+    "https://alpha-retail.example/category/widgets?page=2": "fixtures/mock_site/alpha/widgets_page2.html",
+    "https://alpha-retail.example/product/widget-pro": "fixtures/mock_site/alpha/widget_pro.html",
+    "https://alpha-retail.example/product/widget-lite": "fixtures/mock_site/alpha/widget_lite.html",
+    "https://alpha-retail.example/product/widget-max": "fixtures/mock_site/alpha/widget_max.html",
+    "https://beta-market.example/collections/smart-home": "fixtures/mock_site/beta/smart_home_page1.html",
+    "https://beta-market.example/collections/smart-home?p=2": "fixtures/mock_site/beta/smart_home_page2.html",
+    "https://beta-market.example/p/hub-mini": "fixtures/mock_site/beta/hub_mini.html",
+    "https://beta-market.example/p/camera-plus": "fixtures/mock_site/beta/camera_plus.html",
+    "https://beta-market.example/p/sensor-pack": "fixtures/mock_site/beta/sensor_pack.html"
+  },
+  "storage": {
+    "outputDir": "data/runs",
+    "format": "jsonl",
+    "partitionBy": [
+      "run_id",
+      "source_domain"
+    ]
+  }
+}

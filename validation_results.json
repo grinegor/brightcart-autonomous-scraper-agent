@@ -1,0 +1,29 @@
+{
+  "discovery": "pass",
+  "duplicate_rate": 0,
+  "errors": [],
+  "extraction": "pass",
+  "run_result": {
+    "detail_pages": 6,
+    "discovered_pages": 10,
+    "duplicates_skipped": 0,
+    "failed_pages": [],
+    "records_extracted": 6,
+    "records_written": 6,
+    "run_id": "validation_run_repeat",
+    "skipped_pages": [
+      {
+        "reason": "domain_not_allowed",
+        "url": "https://outside.example/category/widgets"
+      }
+    ],
+    "status": "success",
+    "storage_partitions": [
+      "data/runs/validation_run_repeat/alpha-retail.example/products.jsonl",
+      "data/runs/validation_run_repeat/beta-market.example/products.jsonl"
+    ]
+  },
+  "schema_conformance": "pass",
+  "status": "pass",
+  "storage": "pass"
+}
