@@ -1,6 +1,6 @@
 # Final Submission
 
-Status: ready for TaskLearn submission.
+Status: accepted by TaskLearn on attempt 1.
 
 TaskLearn requires:
 
@@ -18,3 +18,9 @@ Validated locally:
 - `python3 -m brightcart_scraper.cli run --config config/target_scope.json --run-id validation_run`
 - `python3 scripts/validate_run.py --config config/target_scope.json --run-id validation_run_repeat`
 - `python3 scripts/secret_scan.py`
+
+TaskLearn result:
+
+- `New High Score!`
+- `82 / 100`
+- `cman01 has completed all deliverables, met requirements, and successfully passed the AI evaluation metrics.`

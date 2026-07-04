@@ -14,28 +14,28 @@ github_url
 
 ## Attempt count
 
-0
+1
 
 ## Final TaskLearn status
 
-Pending TaskLearn submission. Public repository is published at `https://github.com/grinegor/brightcart-autonomous-scraper-agent`.
+Success. TaskLearn accepted the submission on attempt 1.
 
 ## Scores/status text when visible
 
-Not available yet.
+`New High Score!`; `82 / 100`; `cman01 has completed all deliverables, met requirements, and successfully passed the AI evaluation metrics.`
 
 ## Success screenshot path
 
-Not available yet.
+`submission_attempts/attempt_1/success.png`
 
 ## Feedback summaries for failed attempts
 
-None yet.
+None. Attempt 1 was accepted.
 
 ## Fixes applied after feedback
 
-None from TaskLearn yet. Local checker fix: direct script import path corrected and validation rerun successfully.
+None from TaskLearn. Local checker fix: direct script import path corrected and validation rerun successfully.
 
 ## Blockers
 
-None at local validation and publication stage. `gh repo create --push` created the repository but hit the known Homebrew Git `_curl_global_trace` push failure; `/usr/bin/git push -u origin main` succeeded.
+None. `gh repo create --push` created the repository but hit the known Homebrew Git `_curl_global_trace` push failure; `/usr/bin/git push -u origin main` succeeded.

@@ -4,6 +4,8 @@
 
 PASS
 
+TaskLearn accepted the submission on attempt 1 with `New High Score!` and score `82 / 100`.
+
 ## Public repository
 
 `https://github.com/grinegor/brightcart-autonomous-scraper-agent`
